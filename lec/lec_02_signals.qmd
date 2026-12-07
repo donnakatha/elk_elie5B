@@ -10,6 +10,8 @@ Toleranzen/Fehlergrenzen
 
 ## Einfache Signale
 
+
+
 * Signale repräsentieren Informationen
   * Ein Beispiel: Temperatur eines Backofens
   * Mögliche Signale: 	\- Temperatur des Backofens	\- Temperatur und Feuchtigkeit des Kuchenteigs	\- Geschmack/Qualität des Kuchens
@@ -37,13 +39,15 @@ Sprung und Impuls sind plötzliche Amplitudenänderungen\.
 
 ## Zeitdiskrete Signale
 
-## The Data Conversion Problem
+## Datenkonvertierung
 
-* Real world signals: Continuous time\, continuous amplitude
-* Digital abstraction: Discrete time\, discrete amplitude
-* Two problems:
-  * How to discretize in time and amplitude A/D conversion \(ADC\)
-  * How to “un\-discretize” in time and amplitude D/A conversion \(DAC\)
+
+
+* Reale Welt: Kontinuierliche Zeit\, kontinuierliche Amplitude
+* Digitale Abtraktion: Diskrete Zeit\, diskrete Amplitude
+* Zwei Herausforderungen:
+  * Wie diskretisiert man Zeit und Amplitude? Analog zu digital Umsetzung: ADC\, engl\.
+  * Wie “de\-discretisiert” man Zeit und Amplitude? Digital zu analog Umsetzung: DAC\, engl\.
 
 
 ## Analog-to-Digital (A/D) Conversion

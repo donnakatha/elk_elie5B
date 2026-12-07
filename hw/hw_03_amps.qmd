@@ -1,27 +1,25 @@
 # Verstärker
 
 ## BJT Kennlinien 
-Erzeugen Sie das Ausgangskennlinienfeld eines npn-Transistors in Emitterschaltung mit Hilfe von LTspice.
+Erzeugen Sie das Ausgangskennlinienfeld eines npn-Transistors in Emitterschaltung mit Hilfe von SPICE.
 
 Der zu verwendende Bipolartransistor habe dabei folgende Kenndaten:
 
-::: {#tab:hw03p1}
-  ----------- -------------- ---------------- ----------------------------------
-   Parameter      SPICE              npn Wert Erläuterung
-               Modellparam.                   
-     $B_F$          BF                    250 Ideale Vorwärtsstromverstärkung
-     $B_I$          BR                      6 Ideale Rückwärtsstromverstärkung
-   $V_{AF}$        VAF                   25 V Vorwärts-Early-Spannung
-     $I_S$          IS         10 × 10^−15^ A Transfersättigungsstrom
-     $r_b$          RB                   10 Ω Basisbahnwiderstand
-     $r_c$          RC                    2 Ω Kollektorbahnwiderstand
-     $r_e$          RE                  0.5 Ω Emitterbahnwiderstand
-  ----------- -------------- ---------------- ----------------------------------
 
+  | Parameter |    SPICE     |      npn Wert       |           Erläuterung            |
+  |           | Modellparam. |                     |                                  |
+  |:---------:|:------------:|:-------------------:|:--------------------------------:|
+  |   $B_F$   |      BF      |         250         | Ideale Vorwärtsstromverstärkung  |
+  |   $B_I$   |      BR      |          6          | Ideale Rückwärtsstromverstärkung |
+  | $V_{AF}$  |     VAF      |        25 V         |     Vorwärts-Early-Spannung      |
+  |   $I_S$   |      IS      | $10\cdot 10^{−15} A |     Transfersättigungsstrom      |
+  |   $r_b$   |      RB      |     10 $\Omega$     |       Basisbahnwiderstand        |
+  |   $r_c$   |      RC      |     2 $\Omega$      |     Kollektorbahnwiderstand      |
+  |   $r_e$   |      RE      |    0.5 $\Omega$     |      Emitterbahnwiderstand       |
+
+  
   : Typische Parameter des Bipolartransistors
-:::
 
-[]{#tab:hw03p1 label="tab:hw03p1"}
 
 ## Modellanweisung
 Schreiben Sie eine Modellanweisung mit den Kenndaten, um den Transistor zu simulieren. Nutzen Sie zur Lösung der Aufgabe
@@ -29,53 +27,54 @@ Literatur aus der Referenzliste in AULIS z.B. von @tietze2012 oder @reisch2007. 
 
 ::: {.callout-caution collapse="true"}
 ### Lösung
-Die zur Simulation notwendige SPICE-Netzliste (LTspice):
+Die zur Simulation notwendige SPICE-Netzliste:
 
-``` c 
-* Ausgangskennlinienfeld npn-BJT
-vben vbn 0 {be}
-vcen vcn 0 {ce}
+```spice 
+.title Ausgangskennlinienfeld npn-BJT
+
+vben vbn 0 dc 0.8
+vcen vcn 0 dc 2.5
 Qn1 vcn vbn 0 0 BIPO
 
+* LIBRARY
 .include elk.lib
-.dc param ce 0.0 5.0 0.05
-.step param be list 0.74 0.76 0.78 0.8 0.85 0.9
+
+* ANALYSIS
+.dc vcen 0.0 5.0 0.05 vben 0.74 0.9 0.02
 
 .end
 ```
 :::
 
 ## Emitterschaltung
-Gegeben ist ein npn Bipolartransistor in Emitterschaltung, $V_{CC}$=15 V, $R_C$=470 Ω, $T$=300 K.
+Gegeben ist ein npn Bipolartransistor in Emitterschaltung, $V_{CC}$=15 V, $R_C$=470$\Omega$, $T$=300 K.
 
 Die Kenndaten des Bipolartransistors lauten:
 
-::: {#tab:hw03p2}
-  ------------- -------------- ---------------- ----------------------------------
-    Parameter       SPICE              npn Wert Erläuterung
-                 Modellparam.                   
-      $B_F$           BF                    250 Ideale Vorwärtsstromverstärkung
-      $B_I$           BR                      6 Ideale Rückwärtsstromverstärkung
-    $V_{AF}$         VAF                   30 V Vorwärts-Early-Spannung
-      $I_S$           IS         10 × 10^−15^ A Transfersättigungsstrom
-    $\tau_F$          TF                 400 ps Ideale Vorwärtstransitzeit
-      $r_b$           RB                   10 Ω Basisbahnwiderstand
-    $C_{je0}$        CJE                  20 pF EB Sperrschichtkapazität
-   $\psi_{0e}$       VJE                  0.9 V EB Diffusionsspannung
-      $n_e$          MJE                    0.4 EB Gradationsexponent
-   $C_{\mu 0}$       CJC                  10 pF BC Sperrschichtkapazität
-   $\psi_{0c}$       VJC                  0.8 V BC Diffusionsspannung
-      $n_c$          MJC                    0.4 BC Gradationsexponent
-  ------------- -------------- ---------------- ----------------------------------
+
+  |  Parameter  |    SPICE     |      npn Wert       |           Erläuterung            |
+  |             | Modellparam. |                     |                                  |
+  |:-----------:|:------------:|:-------------------:|:--------------------------------:|
+  |    $B_F$    |      BF      |         250         | Ideale Vorwärtsstromverstärkung  |
+  |    $B_I$    |      BR      |          6          | Ideale Rückwärtsstromverstärkung |
+  |  $V_{AF}$   |     VAF      |        30 V         |     Vorwärts-Early-Spannung      |
+  |    $I_S$    |      IS      | $10\cdot 10^{−15} A |     Transfersättigungsstrom      |
+  |    $r_b$    |      RB      |     10 $\Omega$     |       Basisbahnwiderstand        |
+  |    $r_c$    |      RC      |     2 $\Omega$      |     Kollektorbahnwiderstand      |
+  |    $r_e$    |      RE      |    0.5 $\Omega$     |      Emitterbahnwiderstand       |
+  |  $\tau_F$   |      TF      |       400 ps        |    Ideale Vorwärtstransitzeit    |
+  |  $C_{je0}$  |     CJE      |        20 pF        |     EB Sperrschichtkapazität     |
+  | $\psi_{0e}$ |     VJE      |        0.9 V        |      EB Diffusionsspannung       |
+  |    $n_e$    |     MJE      |         0.4         |      EB Gradationsexponent       |
+  | $C_{\mu 0}$ |     CJC      |        10 pF        |     BC Sperrschichtkapazität     |
+  | $\psi_{0c}$ |     VJC      |        0.8 V        |      BC Diffusionsspannung       |
+  |    $n_c$    |     MJC      |         0.4         |      BC Gradationsexponent       |
+
 
   : Typische Parameter des Bipolartransistors
-:::
-
-[]{#tab:hw03p2 label="tab:hw03p2"}
 
 Bestimmen Sie per Handrechnung den Basisvorwiderstand $R_B$ derart, so dass der Arbeitspunkt der Ausgangsspannung bei
-$V_2$=8 V liegt. Simulieren Sie den Frequenzgang der Emitterschaltung mit SPICE, wobei die Lastimpedanz eine
-RC-Parallelschaltung ist, $R_L$=1 k Ω und $C_L$=10 pF.
+$V_2$=8 V liegt. Simulieren Sie den Frequenzgang der Emitterschaltung mit SPICE, wobei die Lastimpedanz eine RC-Parallelschaltung ist, $R_L$=1 k$\Omega$ und $C_L$=10 pF.
 
 <figure id="fig:hw03p2" data-latex-placement="h">
 
@@ -117,9 +116,9 @@ $$
 R_B = \frac{V_{CC}-V_{BE}}{I_B} = \SI{307}{k\ohm}.
 $$
 
-SPICE-Netzliste (LTspice):
+SPICE-Netzliste:
 
-``` c
+```spice
 * Simulation des Frequenzgangs, Emitter-Schaltung
 Vin N002 0 AC 1
 VCC N001 0 15

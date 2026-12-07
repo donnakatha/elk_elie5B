@@ -6,9 +6,9 @@
 #       extension: .py
 #       format_name: percent
 #       format_version: '1.3'
-#       jupytext_version: 1.16.1
+#       jupytext_version: 1.19.7
 #   kernelspec:
-#     display_name: Python 3 (ipykernel)
+#     display_name: Python 3
 #     language: python
 #     name: python3
 # ---
@@ -24,7 +24,7 @@ import matplotlib.pyplot as plt
 # ## Laden der raw LTspice-Datei in die Python-Arbeitsumgebung
 
 # %%
-# !LTspice -b Activity_19_1N4001.cir
+# #!LTspice -b Activity_19_1N4001.cir
 file = "./Activity_19_1N4001.raw"
 raw = ltspice.Ltspice(file)
 raw.parse()

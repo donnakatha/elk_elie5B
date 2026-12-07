@@ -68,6 +68,7 @@ book:
         - lab/lab_04_Activity_23.qmd
     #   - lab/lab_05_dega_Activity.ipynb
         - lab/lab_06_AnalogCircuits.ipynb
+        - lab/lab_07_CurveTracer.ipynb
     
     # - part: Transistor-Thermometer
     #  chapters:

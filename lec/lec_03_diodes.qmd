@@ -1,0 +1,209 @@
+# Dioden
+
+## Diode als Schaltelemente (1)
+
+Einweggleichrichter
+
+Vollwellengleichrichter
+
+Quelle: Elektronische Bauelemente\, Reisch
+
+Spannungsverdopplung
+
+Quelle: Elektronische Bauelemente\, Reisch
+
+Spannungsstabilisierung\, Spannungsreferenz
+
+Quelle: Elektronische Bauelemente\, Reisch\, Kap\. 15\.4
+
+Spannungsbegrenzung
+
+![](../images/lec-03-diodes_4.png)
+
+Quelle: Microelectronics\, Razavi
+
+## Diode als Festkörper / Halbleiterphysik
+
+pn\-Übergang
+
+
+
+  * Ladungsträger in Festkörpern
+    * KristallstrukturEnergiezustände
+  * Ladungsträgerdichte
+    * Dotierung
+  * Transportmechanismen
+    * DriftDiffusion
+* Ladungsträgerkonzentration
+    * Modell freier Elektronen
+    * Quantentheorie\, Welle\-Teilchen\-Dualismus
+    * Schrödingergleichung\, Materiewelle
+* Transportmechanismen\,
+    * Driftstrom
+    * Diffusionsstrom
+    * Thermostrom
+  * Die hier präsentierten Inhalte zur Halbleiterphysik sind den Kap\. 8\, Atom\- und Kernphysik und Kap\. 9\, Festkörperphysik\, des Buches  _Physik für Ingenieure_  von Hering 2012\, sowie Kap\. 12\, Halbleiter\, des Buches  _Elektronische Bauelemente_  von Reisch\, 2007 entnommen\.
+
+
+## Grundlagen der Elektrotechnik (1)
+
+Als Vorbereitung für ein besseres Verständnis der Halbleiterphysik\, sollten die Grundbegriffe aus den Grundlagenvorlesungen der ersten beiden Semester aufgefrischt werden\. Rufen Sie sich folgende physikalische Größen und Gesetze in Erinnerung:
+
+Elektrische Stromstärke
+
+Elektrische Spannung
+
+Kirchhoff’schen Gesetze
+
+Elektrische Energie
+
+Elektrische Leistung\.
+
+## Einführung in die Halbleiterphysik
+
+## Elektronen im Festkörper
+
+![](../images/lec-03-diodes_5.png)
+
+## Energiebänder-Modell (1)
+
+## Newton Mechanik vs. Quantentheorie
+
+## Energiebandstruktur
+
+![](../images/lec-03-diodes_6.png)
+
+## Aufenthaltswahrscheinlichkeit
+
+![](../images/lec-03-diodes_7.png)
+
+## Reduziertes Zonenschema
+
+## Besetzungswahrscheinlichkeit
+
+## Fermi-Dirac-Verteilungsfunktion
+
+![](../images/lec-03-diodes_8.png)
+
+## Fermi-Dirac-Statistik
+
+## Halbleiter im thermischen Gleichgewicht
+
+## Bändermodelle des pn-Übergangs (1)
+
+Entn:  Physics of Semiconductor Devices\, Sze
+
+Entn: Grundlagen der Halbleiterphysik\, Smoliner
+
+## Stromgleichung
+
+## Kontinuitätsgleichung
+
+## Poisson-Gleichung
+
+## Abrupter pn-Übergang
+
+Quelle: Elektronische Bauelemente\, Reisch\, 2007\, Kap\. 14
+
+## Sperrschichtnäherung (1)
+
+![](../images/lec-03-diodes_13.png)
+
+Quelle: Microelectronics\, Razavi
+
+Quelle: Elektonische Bauelemente\, Reisch
+
+## Speicherladung / Schaltverhalten
+
+Spannungsabhängiger Kondensator
+
+![](../images/lec-03-diodes_16.png)
+
+Quelle: Microelectronics\, Razavi
+
+## Sperrschichtkapazität
+
+Quelle: Elektronische Bauelemente\, Reisch
+
+## Diffusionskapazität
+
+Quelle: Elektronische Bauelemente\, Reisch
+
+## Temperaturabhängigkeit
+
+Diodenparameter eine Funktion der Temperatur
+
+## Modellierung
+
+Diode als Schalter \(oder Wasserventil\)
+
+Diode als Konstantspannungsquelle
+
+Diode mit Großsignal\- und Kleinsignalverhalten
+
+## Ideale Diode
+
+Quelle: Aktive Elektronische Bauelemente\, Stiny
+
+## Näherungen der Diodenkennlinie - 0. Ordn.
+
+Quelle: Aktive Elektronische Bauelemente\, Stiny
+
+## Näherung der Diodenkennlinie – 1. Ord.
+
+Quelle: Aktive Elektronische Bauelemente\, Stiny
+
+Quelle: Aktive Elektronische Bauelemente\, Stiny
+
+## IV Charakteristik (real)
+
+## Sättigungsstrom
+
+## SPICE Modellanweisung
+
+Quelle: Elektronische Bauelemente\, Reisch
+
+## Groß- und Kleinsignalmodell
+
+Großsignalmodell				Kleinsignalmodell
+
+Quelle: Elektronische Bauelemente\, Reisch
+
+## Kleinsignalanalyse
+
+Quelle: Aktive elektronische Bauelemente\, Stiny\, Springer\, 2019
+
+## Diode Small-Signal Model (1)
+
+![](../images/lec-03-diodes_32.jpg)
+
+![](../images/lec-03-diodes_33.jpg)
+
+Quelle: Microelectronic Circuit Design\, Jaeger/Blaclock\, 6\. Ed\.\, Kap\. 7\.4
+
+_g_  _d_  is small but non\-zero for  _I_  _D_  = 0 because slope of diode equation is nonzero at the origin\.
+
+At the origin\, the diode conductance and resistance are given by:
+
+![](../images/lec-03-diodes_34.jpg)
+
+![](../images/lec-03-diodes_35.jpg)
+
+Quelle: Microelectronic Circuit Design\, Jaeger/Blaclock\, 6\. Ed\.\, Kap\. 7\.4
+
+## Kleinsignalgrößen
+
+Quelle: Aktive elektronische Bauelemente\, Stiny
+
+## Kleinsignalübertragung
+
+Quelle: Aktive elektronische Bauelemente\, Stiny
+
+## Übungen SPICE Analysen
+
+Gleichstromanalyse – die \.op\-Anweisung \, Ref\. Kap\. 4\.4\.1\, Reisch\, 2007Anzeige der Kleinsignalkenngrößen im Arbeitspunkt \(AP\)
+
+Arbeitspunkt bei Spannungssteuerung\, Ref\. Kap\. 14\.1\.4\, Reisch\, 2007Iterative Lösung der nicht\-linearen Beziehung zw\. Diodenstrom \(ID\) und Diodenspannung  \(VD\)\, vgl\. Bsp\. 14\.1\.5
+
+Admittanz einer Diode\, Bsp\. 14\.3\.1Handrechnung und SPICE \.ac\-Analyse
+
