@@ -8,7 +8,7 @@ Schreiben Sie ein Programm in Matlab oder Python, welches mithilfe einer Fourier
 ### Lösung
 
 Mit MATLAB:
-``` matlab
+```matlab
 % Dieses Skript plottet die Fourierreihe eines Rechteckpulses
 % aus einer  Matheformelsammlung
 % y = (4*a)/pi [sin(wt) + sin(3wt)/3 + sin(5wt)/5 + ...]
@@ -44,7 +44,7 @@ axis([0, 10, -2, 2])
 ```
 
 Mit Python:
-``` python
+```python
 """
 Fourier Series - Square Wave
 f(t) = (4a)/pi [sin(wt) + sin(3wt)/3 + sin(5wt)/5 + ...]
@@ -119,7 +119,7 @@ H(j \omega) &= \frac{V_{out}(j\omega)}{V_{in}(j\omega)} \\
 ::: {.callout-caution collapse="true"}
 ### Lösung
 
-``` c
+```spice
 * Uebertragungsfunktion und Rauschanalyse eines RC-Tiefpasses
 
 * NETZWERK
